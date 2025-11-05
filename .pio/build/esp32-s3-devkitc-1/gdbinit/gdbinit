@@ -1,0 +1,2 @@
+source /home/tamim-khan/Documents/PlatformIO/Projects/olle_wearable_fw/.pio/build/esp32-s3-devkitc-1/gdbinit/symbols
+source /home/tamim-khan/Documents/PlatformIO/Projects/olle_wearable_fw/.pio/build/esp32-s3-devkitc-1/gdbinit/connect
